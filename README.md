@@ -45,6 +45,14 @@ See my portfolio with 10 work samples: **[mesharifx/portfolio](https://github.co
 
 My MQL5 profile and Market products: **[mql5.com/en/users/mesharifx](https://www.mql5.com/en/users/mesharifx)**
 
+### Trading certificate
+
+One of several trading certificates I hold, for proven risk management and strict discipline:
+
+<img src="https://raw.githubusercontent.com/mesharifx/portfolio/main/images/crypto-fund-trader-certificate.png" alt="Crypto Fund Trader certificate of achievement" width="420">
+
+### Samples
+
 | | |
 |---|---|
 | ![n8n AI workflow](https://raw.githubusercontent.com/mesharifx/portfolio/main/images/n8n-ai-workflow.jpg) | ![AI chatbot](https://raw.githubusercontent.com/mesharifx/portfolio/main/images/ai-chatbot.jpg) |
