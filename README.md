@@ -1,8 +1,8 @@
 ## Hi, I'm Meshari
 
-**AI Automation & Chatbots | Websites | Excel & Data | Virtual Assistant**
+**AI Automation & Chatbots | Excel & Data | MQL5 & Trading Tools | Virtual Assistant**
 
-I help businesses save time and grow with AI automation, chatbots, websites, Excel and reliable admin support, so you can focus on what matters.
+I help businesses and traders save time and grow with AI automation, chatbots, websites, Excel, trading tools and reliable admin support, so you can focus on what matters.
 
 ### What I can do for you
 
@@ -19,17 +19,31 @@ I help businesses save time and grow with AI automation, chatbots, websites, Exc
 - Virtual assistance: data entry, PDF to Excel, data cleanup, web research and admin tasks
 - Arabic <> English translation and proofreading (native Arabic speaker)
 
+### Trading technology
+
+- MT4 / MT5 Expert Advisors, custom indicators, scripts and trade managers (MQL4 / MQL5)
+- Risk management and drawdown protection tools for trading accounts
+- TradingView Pine Script v6 indicators, strategies and alerts
+- Converting Pine Script to MT5 and MQL4 to MQL5
+- Python trading bots for Binance and Bybit, and TradingView to MT5 bridges
+- Strategy Tester backtesting, optimization and clear test reports
+- Fixing and upgrading existing EAs and indicators
+
 ### Why work with me
 
 - Bachelor's degree in Business Administration (Economics), King Abdulaziz University
 - 18 years working with financial data, Excel models and reports, including 5 years as co-founder of a fintech software company
+- Trading forex and gold since 2008, and I build and test my own EAs and trading tools
+- Seller on the MQL5 Market with published products: Risk Manager Pro SmartLot Assistant and DrawdownGuard Account Protector
 - Native Arabic, fluent English
 - Fast replies, on-time delivery and revisions as agreed in each package
-- 14-day bug-fix guarantee on websites, chatbots, automations and spreadsheets
+- 14-day bug-fix guarantee on websites, chatbots, automations, spreadsheets and trading tools
 
 ### Work samples
 
 See my portfolio with 10 work samples: **[mesharifx/portfolio](https://github.com/mesharifx/portfolio)**
+
+My MQL5 profile and Market products: **[mql5.com/en/users/mesharifx](https://www.mql5.com/en/users/mesharifx)**
 
 | | |
 |---|---|
