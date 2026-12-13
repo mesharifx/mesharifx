@@ -46,7 +46,7 @@ Whether you are a startup, an agency or an established company, in the Middle Ea
 ### Work samples and profiles
 
 - Portfolio with work samples: **[mesharifx/portfolio](https://github.com/mesharifx/portfolio)**
-- Upwork profile and services: **[upwork.com/freelancers/~0102a371732cf4b25b](https://www.upwork.com/freelancers/~0102a371732cf4b25b)**
+- Upwork profile and services: **[upwork.com/freelancers/mesharifx](https://www.upwork.com/freelancers/mesharifx)**
 - MQL5 profile and Market products: **[mql5.com/en/users/mesharifx](https://www.mql5.com/en/users/mesharifx)**
 
 ### Trading certificate
