@@ -4,6 +4,8 @@
 
 One reliable partner for international and Arab companies: AI automation, websites, data and business documents, delivered in English and Arabic. I also build and test trading tools for MT4, MT5, TradingView and crypto exchanges.
 
+Whether you are a startup, an agency or an established company, in the Middle East or anywhere in the world, I take work off your plate and deliver it clean, on time and at a fixed price.
+
 ### What I can do for you
 
 - AI assistants for phone calls, WhatsApp and websites that answer your customers 24/7 in English or Arabic, fully managed
