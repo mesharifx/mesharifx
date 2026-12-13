@@ -1,22 +1,23 @@
 ## Hi, I'm Meshari
 
-**AI Automation & Chatbots | Excel & Data | MQL5 & Trading Tools | Virtual Assistant**
+**AI Assistants, Automation & CRM | Websites & Stores | Excel & Docs | Trading Tools**
 
-I help businesses and traders save time and grow with AI automation, chatbots, websites, Excel, trading tools and reliable admin support, so you can focus on what matters.
+One reliable partner for international and Arab companies: AI automation, websites, data and business documents, delivered in English and Arabic. I also build and test trading tools for MT4, MT5, TradingView and crypto exchanges.
 
 ### What I can do for you
 
+- AI assistants for phone calls, WhatsApp and websites that answer your customers 24/7 in English or Arabic, fully managed
 - AI automation: connect your tools and remove repetitive work with Zapier, Make, n8n and Python
-- AI chatbots for websites, WhatsApp and Telegram (FAQ, customer support, lead capture)
-- Landing pages, WordPress websites and Shopify stores
-- Excel and Google Sheets formulas, automation and KPI dashboards (Power BI and Looker Studio too)
-- Business plans, feasibility studies and financial models
-- Bookkeeping in QuickBooks, Xero or Excel
+- CRM setup in HubSpot or Zoho: sales pipelines, automations and dashboards
+- Landing pages, WordPress websites and online stores on Shopify, Salla or Zid
+- SEO blog articles and website content in English and Arabic
+- Google Business Profile setup so local customers find you on Google Maps
+- Excel and Google Sheets automation, KPI dashboards, Power BI and Looker Studio
+- Business plans, feasibility studies and financial models for investors and banks
+- Company profiles and tender / RFP proposals, including government tenders in Saudi Arabia
 - Market and competitor research with a clear summary report
-- Email marketing in Mailchimp or Klaviyo, and social media designs in Canva
 - PowerPoint presentations and pitch decks
-- Resume and LinkedIn profile writing
-- Virtual assistance: data entry, PDF to Excel, data cleanup, web research and admin tasks
+- Virtual assistance: data entry, PDF to Excel and web research
 - Arabic <> English translation and proofreading (native Arabic speaker)
 
 ### Trading technology
@@ -32,18 +33,19 @@ I help businesses and traders save time and grow with AI automation, chatbots, w
 ### Why work with me
 
 - Bachelor's degree in Business Administration (Economics), King Abdulaziz University
-- 18 years working with financial data, Excel models and reports, including 5 years as co-founder of a fintech software company
-- Trading forex and gold since 2008, and I build and test my own EAs and trading tools
+- 10+ years working with financial data, Excel models and reports, including 5 years as co-founder of a fintech software company
+- Trading forex and gold for over 10 years, and I build and test my own EAs and trading tools
 - Seller on the MQL5 Market with published products: Risk Manager Pro SmartLot Assistant and DrawdownGuard Account Protector
-- Native Arabic, fluent English
-- Fast replies, on-time delivery and revisions as agreed in each package
-- 14-day bug-fix guarantee on websites, chatbots, automations, spreadsheets and trading tools
+- Native Arabic and fluent English, so one person can serve both your local and international customers
+- Based in UTC+3: overlap with the Gulf and European workday and with US mornings
+- Fixed prices, clear milestones and a 14-day free fix guarantee on what I build
+- One-time projects or monthly plans, so I can keep working with you as part of your team
 
-### Work samples
+### Work samples and profiles
 
-See my portfolio with 10 work samples: **[mesharifx/portfolio](https://github.com/mesharifx/portfolio)**
-
-My MQL5 profile and Market products: **[mql5.com/en/users/mesharifx](https://www.mql5.com/en/users/mesharifx)**
+- Portfolio with work samples: **[mesharifx/portfolio](https://github.com/mesharifx/portfolio)**
+- Upwork profile and services: **[upwork.com/freelancers/~0102a371732cf4b25b](https://www.upwork.com/freelancers/~0102a371732cf4b25b)**
+- MQL5 profile and Market products: **[mql5.com/en/users/mesharifx](https://www.mql5.com/en/users/mesharifx)**
 
 ### Trading certificate
 
